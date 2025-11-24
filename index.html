@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎂 20岁生日快乐 - 给我的特别女孩</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="birthday-header">
+            <h1 class="glow-text">🎉 Happy 20th Birthday! 🎉</h1>
+            <p class="subtitle">致我心中最特别的你</p>
+        </header>
+
+        <main class="content-grid">
+            <section class="blessing-section">
+                <div class="message-container">
+                    <div id="typedMessage" class="typed-message"></div>
+                </div>
+            </section>
+
+            <section class="interaction-section">
+                <div class="button-group">
+                    <button class="action-btn love-letter-btn" onclick="openLoveLetter()">
+                        💖 打开情书
+                    </button>
+                    <button class="action-btn memory-btn" onclick="showMemoryAlbum()">
+                        📷 回忆相册
+                    </button>
+                    <button class="action-btn wish-btn" onclick="makeWish()">
+                        🌟 生日愿望
+                    </button>
+                </div>
+            </section>
+
+            <section class="counter-section">
+                <div class="counter">
+                    <span id="loveCounter">0</span>
+                    <small>颗心为你跳动</small>
+                </div>
+            </section>
+        </main>
+
+        <div id="loveLetterModal" class="modal hidden">
+            <div class="modal-content">
+                <span class="close" onclick="closeLoveLetter()">&times;</span>
+                <div class="letter-paper">
+                    <h3>💌 给我的20岁女孩</h3>
+                    <div class="letter-body" id="letterContent"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="fallingHearts"></div>
+    <div id="blessingPopups" class="popups-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

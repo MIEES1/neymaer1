@@ -1,0 +1,270 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #ff6b9d 0%, #9d4edd 50%, #667eea 100%);
+    min-height: 100vh;
+    overflow-x: hidden;
+    color: white;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.birthday-header {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.glow-text {
+    font-size: 2.5em;
+    text-align: center;
+    text-shadow: 0 0 10px #ff6b6b, 0 0 20px #ff6b6b;
+    animation: glow 2s ease-in-out infinite alternate;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #ff6b6b, 0 0 20px #ff6b6b; }
+    to { text-shadow: 0 0 20px #ff6b6b, 0 0 30px #ff6b6b, 0 0 40px #ff6b6b; }
+}
+
+.message-container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px;
+    margin: 20px 0;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.typed-message {
+    font-size: 1.2em;
+    line-height: 1.6;
+    min-height: 120px;
+    text-align: center;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 30px 0;
+}
+
+.action-btn {
+    padding: 15px 25px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: white;
+}
+
+.love-letter-btn {
+    background: linear-gradient(45deg, #ff6b6b, #ee5a24);
+}
+
+.memory-btn {
+    background: linear-gradient(45deg, #9d4edd, #c77dff);
+}
+
+.wish-btn {
+    background: linear-gradient(45deg, #ffd700, #ffaa00);
+    color: #333;
+}
+
+.action-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.counter-section {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.counter {
+    font-size: 2em;
+    font-weight: bold;
+    color: #ffd700;
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: white;
+    padding: 0;
+    border-radius: 15px;
+    max-width: 500px;
+    width: 90%;
+    max-height: 80vh;
+    overflow-y: auto;
+    position: relative;
+}
+
+.letter-paper {
+    padding: 30px;
+    color: #333;
+    line-height: 1.6;
+}
+
+.letter-body {
+    margin-top: 15px;
+}
+
+.close {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    font-size: 2em;
+    cursor: pointer;
+    color: #ff6b6b;
+}
+
+.heart {
+    position: fixed;
+    top: -10px;
+    font-size: 20px;
+    pointer-events: none;
+    z-index: 1;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.popups-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 999;
+}
+
+.blessing-popup {
+    position: absolute;
+    padding: 15px 20px;
+    border-radius: 20px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    animation: popupFloat 4s ease-in-out forwards;
+    pointer-events: none;
+    max-width: 200px;
+    word-wrap: break-word;
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+@keyframes popupFloat {
+    0% {
+        transform: translateY(100vh) scale(0.5);
+        opacity: 0;
+    }
+    20% {
+        transform: translateY(70vh) scale(1);
+        opacity: 1;
+    }
+    80% {
+        transform: translateY(10vh) scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-100px) scale(0.8);
+        opacity: 0;
+    }
+}
+
+.popup-color-1 { background: linear-gradient(135deg, #ff6b6b, #ff8e8e); color: white; }
+.popup-color-2 { background: linear-gradient(135deg, #4ecdc4, #88d3ce); color: white; }
+.popup-color-3 { background: linear-gradient(135deg, #ffe66d, #ffef9f); color: #333; }
+.popup-color-4 { background: linear-gradient(135deg, #ff9ff3, #ffc8f3); color: white; }
+.popup-color-5 { background: linear-gradient(135deg, #74b9ff, #a5d8ff); color: white; }
+.popup-color-6 { background: linear-gradient(135deg, #55efc4, #81ecec); color: white; }
+.popup-color-7 { background: linear-gradient(135deg, #fd79a8, #ffb8d3); color: white; }
+.popup-color-8 { background: linear-gradient(135deg, #a29bfe, #c8c6ff); color: white; }
+
+.hidden {
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+    .glow-text {
+        font-size: 1.8em;
+    }
+    
+    .button-group {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .action-btn {
+        width: 200px;
+    }
+}
+
+@media (max-width: 768px) {
+    .blessing-popup {
+        font-size: 14px;
+        padding: 12px 16px;
+        max-width: 150px;
+    }
+}
+
+@media (max-width: 480px) {
+    .blessing-popup {
+        font-size: 13px;
+        padding: 10px 14px;
+        max-width: 130px;
+    }
+}
+
+@media (orientation: landscape) and (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+    
+    .birthday-header {
+        margin: 10px 0;
+    }
+    
+    .glow-text {
+        font-size: 2em;
+    }
+}
